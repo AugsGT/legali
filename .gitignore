@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Private files
+resume/
+~$*
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Data
+backend/data/*
+!backend/data/README.md
+!backend/data/official.sha256
+# The law text the app and tests read
+!backend/data/final/
+backend/data/chroma/
+backend/data/cleaned_text/
+# Keep raw PDFs if needed, or ignore
+# backend/data/raw_pdfs/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specifics
+dist/
+build/
+*.egg-info/
+
+# Fine-tuning outputs. The small question files are kept: the app reads the
+# example questions, and the tests read the question sets.
+training/data/*
+!training/data/everyday_train.json
+!training/data/everyday_val.json
+!training/data/plain_questions.json
+!training/data/random_questions.json
+!training/data/phase1_questions.json
+!training/data/oos_dev_questions.json
+!training/data/selection_basic_dev.json
+!training/data/selection_multi_dev.json
+!training/data/stage1_cases.json
+!training/data/plain_questions_review.md
+training/outputs/
+training/tools/
+*.tmp
+.claude/
+backend/logs/
+*.db
