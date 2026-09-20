@@ -1,0 +1,35 @@
+# Needs a .env file (copy .env.example). The language model runs outside the
+# container: Ollama on this computer, or OpenRouter.
+#   docker compose up --build
+# After the law data or the search model changes:
+#   docker compose run --rm legali python backend/scripts/ingest.py
+services:
+  legali:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    env_file: .env
+    environment:
+      # "localhost" in .env would mean the container itself. For OpenRouter set
+      # DOCKER_LLM_BASE_URL=https://openrouter.ai/api/v1
+      LLM_BASE_URL: ${DOCKER_LLM_BASE_URL:-http://host.docker.internal:11434/v1}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      # Only reachable from this computer
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - index:/app/backend/data/chroma_db
+      - storage:/app/storage
+      # Search models trained here, if .env selects them
+      - ./training/outputs:/app/training/outputs:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=10)"]
+      interval: 30s
+      timeout: 15s
+      start_period: 10m
+    restart: unless-stopped
+
+volumes:
+  index:
+  storage:

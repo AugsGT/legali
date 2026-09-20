@@ -1,0 +1,17 @@
+# Everything is left out except what backend/Dockerfile copies
+*
+!backend
+!frontend
+!training/data/everyday_train.json
+!training/data/plain_questions.json
+
+**/__pycache__
+**/*.pyc
+**/*.db
+**/*.tmp
+**/.env
+backend/data/chroma_db
+backend/data/official
+backend/data/raw_pdfs
+backend/logs
+backend/tests
