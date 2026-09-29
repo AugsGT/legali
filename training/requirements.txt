@@ -1,0 +1,8 @@
+# Install PyTorch first (CUDA build):
+#   uv pip install torch --index-url https://download.pytorch.org/whl/cu128
+transformers
+peft
+bitsandbytes
+accelerate
+datasets
+sentencepiece
