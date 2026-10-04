@@ -1,0 +1,578 @@
+[
+  {
+    "act": "BNS",
+    "number": 6,
+    "title": "Fractions of terms of punishment.",
+    "question": "How is \"imprisonment for life\" calculated in terms of fractions of punishment?"
+  },
+  {
+    "act": "BNSS",
+    "number": 68,
+    "title": "Service on Government servant.",
+    "question": "What should I do if I need to summon a government employee for a court case?"
+  },
+  {
+    "act": "BNS",
+    "number": 150,
+    "title": "Concealing with intent to facilitate design to wage war.",
+    "question": "What if I accidentally shared information that could help someone plan against the government, even though I didn't mean to?"
+  },
+  {
+    "act": "BSA",
+    "number": 83,
+    "title": "Presumption as to collections of laws and reports of decisions.",
+    "question": "Can a court presume a government-printed law book is genuine?"
+  },
+  {
+    "act": "BNS",
+    "number": 139,
+    "title": "Kidnapping or maiming a child for purposes of begging.",
+    "question": "What if a friend's child was taken and forced to beg on the streets? Is this against the law?"
+  },
+  {
+    "act": "BSA",
+    "number": 114,
+    "title": "Proof of good faith in transactions where one party is in relation of active confidence.",
+    "question": "Who bears the burden of proof in a transaction where there is a question about good faith and one party has a position of active confidence over the other?"
+  },
+  {
+    "act": "BNSS",
+    "number": 174,
+    "title": "Information as to non-cognizable cases and investigation of such cases.",
+    "question": "What should I do if I report a non-cognizable offense to the police, and they start investigating it?"
+  },
+  {
+    "act": "BNSS",
+    "number": 200,
+    "title": "Place of trial where act is an offence by reason of relation to other offence.",
+    "question": "If one act is illegal because of another illegal act, where can I file a case?"
+  },
+  {
+    "act": "BNSS",
+    "number": 321,
+    "title": "Execution of commissions.",
+    "question": "What should I do if my friend's relative needs to give evidence for a commission?"
+  },
+  {
+    "act": "BNSS",
+    "number": 368,
+    "title": "Procedure in case of person of unsound mind tried before Court.",
+    "question": "What should a magistrate do if they think the accused is of unsound mind during a trial?"
+  },
+  {
+    "act": "BNSS",
+    "number": 224,
+    "title": "Procedure by Magistrate not competent to take cognizance of case.",
+    "question": "What should I do if I go to a magistrate who doesn't have the authority to hear my case?"
+  },
+  {
+    "act": "BNSS",
+    "number": 346,
+    "title": "Power to postpone or adjourn proceedings.",
+    "question": "How long can a court adjourn a trial when witnesses are present?"
+  },
+  {
+    "act": "BNSS",
+    "number": 394,
+    "title": "Order for notifying address of previously convicted offender.",
+    "question": "What should I do if my friend was ordered to notify his address after being convicted of a serious crime?"
+  },
+  {
+    "act": "BNSS",
+    "number": 147,
+    "title": "Enforcement of order of maintenance.",
+    "question": "What should I do if I need to enforce a maintenance order in a different city?"
+  },
+  {
+    "act": "BNSS",
+    "number": 463,
+    "title": "Warrant for levy of fine issued by a Court in any territory to which this Sanhita does not extend.",
+    "question": "What should I do if a court in another state issues a warrant for a fine to be collected in my state?"
+  },
+  {
+    "act": "BNSS",
+    "number": 432,
+    "title": "Appellate Court may take further evidence or direct it to be taken.",
+    "question": "When can an appellate court take additional evidence in an appeal?"
+  },
+  {
+    "act": "BNSS",
+    "number": 46,
+    "title": "No unnecessary restraint.",
+    "question": "What should the police do if they arrest someone?"
+  },
+  {
+    "act": "BNS",
+    "number": 344,
+    "title": "Falsification of accounts.",
+    "question": "What should I do if I accidentally changed some numbers in my company's financial record?"
+  },
+  {
+    "act": "BSA",
+    "number": 25,
+    "title": "Admissions not conclusive proof, but may estop.",
+    "question": "Can admissions in a legal case be used as proof, or do they just prevent someone from denying something later?"
+  },
+  {
+    "act": "BNSS",
+    "number": 171,
+    "title": "Prevention of injury to public property.",
+    "question": "What can a police officer do if someone tries to damage a neighbor's street sign?"
+  },
+  {
+    "act": "BNSS",
+    "number": 137,
+    "title": "Discharge of person informed against.",
+    "question": "What should a police officer do if they find no reason to keep someone in custody after an inquiry?"
+  },
+  {
+    "act": "BNSS",
+    "number": 103,
+    "title": "Persons in charge of closed place to allow search.",
+    "question": "What should I do if the owner of a closed store refuses to let me search it under a warrant?"
+  },
+  {
+    "act": "BNSS",
+    "number": 134,
+    "title": "Power to dispense with personal attendance.",
+    "question": "My friend's relative was supposed to appear in court but couldn't. Can a magistrate allow someone to appear through an advocate instead?"
+  },
+  {
+    "act": "BNS",
+    "number": 92,
+    "title": "Causing death of quick unborn child by act amounting to culpable homicide.",
+    "question": "What if I accidentally cause the death of an unborn baby while committing an act that would be harmful to a pregnant woman?"
+  },
+  {
+    "act": "BSA",
+    "number": 10,
+    "title": "Facts tending to enable Court to determine amount are relevant in suits for damages.",
+    "question": "In a car accident case, how do I prove my relative's medical expenses were necessary?"
+  },
+  {
+    "act": "BNSS",
+    "number": 115,
+    "title": "Assistance in relation to orders of attachment or forfeiture of property.",
+    "question": "Can a court in India order the attachment or forfeiture of my property if it's suspected to be from criminal activity?"
+  },
+  {
+    "act": "BNS",
+    "number": 64,
+    "title": "Punishment for rape.",
+    "question": "What should I expect in terms of punishment if I was raped by a police officer while in custody?"
+  },
+  {
+    "act": "BNSS",
+    "number": 40,
+    "title": "Arrest by private person and procedure on such arrest.",
+    "question": "Can a private person arrest someone for a non-bailable offense?"
+  },
+  {
+    "act": "BNSS",
+    "number": 125,
+    "title": "Security for keeping peace on conviction.",
+    "question": "What should I do if my friend was ordered to pay a bond for keeping the peace after being convicted of assault?"
+  },
+  {
+    "act": "BNSS",
+    "number": 457,
+    "title": "Power to appoint place of imprisonment.",
+    "question": "Can the state government choose where a person should be imprisoned?"
+  },
+  {
+    "act": "BNSS",
+    "number": 414,
+    "title": "Appeal from orders requiring security or refusal to accept or rejecting surety for keeping peace or good behaviour.",
+    "question": "I was ordered to give security for good behavior. Can I appeal this decision?"
+  },
+  {
+    "act": "BNSS",
+    "number": 459,
+    "title": "Direction of warrant for execution.",
+    "question": "Who should receive a warrant for execution of imprisonment?"
+  },
+  {
+    "act": "BNS",
+    "number": 99,
+    "title": "Buying child for purposes of prostitution, etc.",
+    "question": "My cousin bought a girl under 18 for a friend's brothel. Could this be a violation of the rule about buying children for prostitution?"
+  },
+  {
+    "act": "BNS",
+    "number": 203,
+    "title": "Public servant unlawfully buying or bidding for property.",
+    "question": "Can a government employee be punished for buying property they are not allowed to purchase?"
+  },
+  {
+    "act": "BNSS",
+    "number": 165,
+    "title": "Power to attach subject of dispute and to appoint receiver.",
+    "question": "What should I do if a dispute over property arises, and the court needs to temporarily control it?"
+  },
+  {
+    "act": "BNS",
+    "number": 18,
+    "title": "Accident in doing a lawful act.",
+    "question": "What if my friend was chopping wood and the axe head flew off, accidentally killing someone? Is my friend responsible?"
+  },
+  {
+    "act": "BNSS",
+    "number": 136,
+    "title": "Order to give security.",
+    "question": "What should I do if the court thinks I need to give security to maintain good behavior?"
+  },
+  {
+    "act": "BNSS",
+    "number": 335,
+    "title": "Record of evidence in absence of accused.",
+    "question": "What should I do if the police can't find the person accused of a crime and they want to use witness statements against them?"
+  },
+  {
+    "act": "BNSS",
+    "number": 44,
+    "title": "Search of place entered by person sought to be arrested.",
+    "question": "What should I do if I suspect someone I know has entered a friend's house, and I need to search for them?"
+  },
+  {
+    "act": "BNS",
+    "number": 35,
+    "title": "Right of private defence of body and of property.",
+    "question": "What if my relative used force to protect their neighbor's property from someone trying to steal it? Is that legal under Indian law?"
+  },
+  {
+    "act": "BSA",
+    "number": 163,
+    "title": "Testimony to facts stated in document mentioned in section 162.",
+    "question": "Can a witness testify about facts in a document even if they don't remember the events?"
+  },
+  {
+    "act": "BSA",
+    "number": 101,
+    "title": "Evidence as to meaning of illegible characters, etc.",
+    "question": "I signed a contract that says \"all my mods,\" but I’m not sure if it means my models or my modeling tools. Can I bring in an expert to clarify this?"
+  },
+  {
+    "act": "BNSS",
+    "number": 486,
+    "title": "Declaration by sureties.",
+    "question": "What do sureties need to do when releasing an accused person on bail in India?"
+  },
+  {
+    "act": "BSA",
+    "number": 131,
+    "title": "Information as to commission of offences.",
+    "question": "My friend's relative was arrested, but they don't know when the police got the information. Can they ask about this?"
+  },
+  {
+    "act": "BNSS",
+    "number": 191,
+    "title": "Complainant and witnesses not to be required to accompany police officer and not to be subject to restraint.",
+    "question": "Can a police officer force a complainant or witness to go with them to court?"
+  },
+  {
+    "act": "BNSS",
+    "number": 231,
+    "title": "Supply of copies of statements and documents to accused in other cases triable by Court of Session.",
+    "question": "What should the police do if they have evidence against me in a case that might go to the Court of Session?"
+  },
+  {
+    "act": "BNSS",
+    "number": 521,
+    "title": "Delivery to commanding officers of persons liable to be tried by Court-martial.",
+    "question": "What should a magistrate do if someone is charged with an offense that could be tried by a Court-martial?"
+  },
+  {
+    "act": "BNS",
+    "number": 51,
+    "title": "Liability of abettor when one act abetted and different act done.",
+    "question": "What if my friend encouraged my cousin to break into a house, and my cousin ended up hurting someone inside? Could my friend be held responsible for the injury?"
+  },
+  {
+    "act": "BNS",
+    "number": 17,
+    "title": "Act done by a person justified, or by mistake of fact believing himself justified, by law.",
+    "question": "What if I accidentally arrest someone thinking they were committing a crime, but they were actually acting in self-defense?"
+  },
+  {
+    "act": "BNS",
+    "number": 242,
+    "title": "False personation for purpose of act or proceeding in suit or prosecution.",
+    "question": "What if someone pretends to be me in a court case and makes a confession?"
+  },
+  {
+    "act": "BNSS",
+    "number": 117,
+    "title": "Seizure or attachment of property.",
+    "question": "Can the police seize or attach my property during an investigation?"
+  },
+  {
+    "act": "BSA",
+    "number": 69,
+    "title": "Admission of execution by party to attested document.",
+    "question": "My friend signed a contract, but didn't have it witnessed. Can he still be held responsible if he admits to signing it?"
+  },
+  {
+    "act": "BNSS",
+    "number": 340,
+    "title": "Right of person against whom proceedings are instituted to be defended.",
+    "question": "Can a person accused of an offence choose their own lawyer to defend them in court?"
+  },
+  {
+    "act": "BNSS",
+    "number": 139,
+    "title": "Contents of bond.",
+    "question": "What do I need to do if I'm released on bail and I'm accused of committing a crime outside my city?"
+  },
+  {
+    "act": "BSA",
+    "number": 133,
+    "title": "Privilege not waived by volunteering evidence.",
+    "question": "Can I still claim privilege if I volunteer information in court?"
+  },
+  {
+    "act": "BNS",
+    "number": 19,
+    "title": "Act likely to cause harm, but done without criminal intent, and to prevent other harm.",
+    "question": "What if someone saved my neighbor's house by knocking down a few walls, but accidentally damaged another house in the process?"
+  },
+  {
+    "act": "BNS",
+    "number": 145,
+    "title": "Habitual dealing in slaves.",
+    "question": "What happens if someone is caught dealing in slaves in India?"
+  },
+  {
+    "act": "BNSS",
+    "number": 409,
+    "title": "Power of High Court to confirm sentence or annul conviction.",
+    "question": "What should I do if the court gives me a sentence and I'm not sure if I can appeal against it?"
+  },
+  {
+    "act": "BNS",
+    "number": 30,
+    "title": "Act done in good faith for benefit of a person without consent.",
+    "question": "Can I be charged if I perform a medical procedure without someone's consent because they were unconscious?"
+  },
+  {
+    "act": "BNS",
+    "number": 187,
+    "title": "Person employed in mint causing coin to be of different weight or composition from that fixed by law.",
+    "question": "My friend's cousin worked at a mint and deliberately changed the composition of coins. Could this be a violation of the law you mentioned?"
+  },
+  {
+    "act": "BNSS",
+    "number": 365,
+    "title": "Conviction or commitment on evidence partly recorded by one Magistrate and partly by another.",
+    "question": "What should I do if one magistrate recorded part of the evidence and was replaced by another?"
+  },
+  {
+    "act": "BSA",
+    "number": 28,
+    "title": "Entries in books of account when relevant.",
+    "question": "When can entries in account books be used in court?"
+  },
+  {
+    "act": "BNS",
+    "number": 273,
+    "title": "Disobedience to quarantine rule.",
+    "question": "What if my neighbor refused to follow the quarantine rules for their boat during an outbreak?"
+  },
+  {
+    "act": "BNSS",
+    "number": 369,
+    "title": "Release of person of unsound mind pending investigation or trial.",
+    "question": "Can a person with mental illness be released on bail while being monitored?"
+  },
+  {
+    "act": "BSA",
+    "number": 52,
+    "title": "Facts of which Court shall take judicial notice.",
+    "question": "My friend and I had a dispute over a contract, and I think the court should know about an international treaty. Should they take notice of it?"
+  },
+  {
+    "act": "BNS",
+    "number": 288,
+    "title": "Negligent conduct with respect to explosive substance.",
+    "question": "Can I be punished for not properly storing fireworks at home?"
+  },
+  {
+    "act": "BNSS",
+    "number": 58,
+    "title": "Person arrested not to be detained more than twenty-four hours.",
+    "question": "My cousin was arrested last night and is still in police custody. Is there a limit on how long they can be held?"
+  },
+  {
+    "act": "BNS",
+    "number": 232,
+    "title": "Threatening any person to give false evidence.",
+    "question": "Can I be punished for threatening someone to give false evidence?"
+  },
+  {
+    "act": "BNSS",
+    "number": 281,
+    "title": "Power to stop proceedings in certain cases.",
+    "question": "What can a magistrate do if my case was started without a complaint, and I want the proceedings to stop?"
+  },
+  {
+    "act": "BNSS",
+    "number": 204,
+    "title": "Place of trial for offences triable together.",
+    "question": "Where can a trial be held for multiple offenses committed by different people?"
+  },
+  {
+    "act": "BNSS",
+    "number": 509,
+    "title": "Non-compliance with provisions of section 183 or section 316.",
+    "question": "What should I do if my relative's confession was admitted in court without following the proper procedure?"
+  },
+  {
+    "act": "BNS",
+    "number": 34,
+    "title": "Things done in private defence.",
+    "question": "Can I be prosecuted for defending myself against an attacker?"
+  },
+  {
+    "act": "BNS",
+    "number": 28,
+    "title": "Consent known to be given under fear or misconception.",
+    "question": "My 14-year-old child agreed to something while drunk. Is this consent valid according to the law?"
+  },
+  {
+    "act": "BNSS",
+    "number": 473,
+    "title": "Power to suspend or remit sentences.",
+    "question": "Can the government suspend or remit my sentence, and what conditions apply?"
+  },
+  {
+    "act": "BNS",
+    "number": 252,
+    "title": "Taking gift to help to recover stolen property, etc.",
+    "question": "What if my friend helped recover stolen money but didn't report the thief to the police? Could he get in trouble?"
+  },
+  {
+    "act": "BSA",
+    "number": 166,
+    "title": "Giving, as evidence, of document called for and produced on notice.",
+    "question": "What happens if one party asks for a document in writing, it is produced, and the other party wants to use it as evidence in court?"
+  },
+  {
+    "act": "BNSS",
+    "number": 333,
+    "title": "Authorities before whom affidavits may be sworn.",
+    "question": "What should I do if I need to make an affidavit for a court in India?"
+  },
+  {
+    "act": "BNSS",
+    "number": 187,
+    "title": "Procedure when investigation cannot be completed in twenty-four hours.",
+    "question": "What should happen if an investigation takes more than 24 hours after an arrest?"
+  },
+  {
+    "act": "BNSS",
+    "number": 528,
+    "title": "Saving of inherent powers of High Court.",
+    "question": "What can a High Court do if someone is trying to misuse the court process against my relative?"
+  },
+  {
+    "act": "BSA",
+    "number": 120,
+    "title": "Presumption as to absence of consent in certain prosecution for rape.",
+    "question": "What does the court assume if a woman says she didn't consent during a rape case in India?"
+  },
+  {
+    "act": "BNSS",
+    "number": 60,
+    "title": "Discharge of person apprehended.",
+    "question": "What should I do if the police arrest me and want to let me go without bail?"
+  },
+  {
+    "act": "BNS",
+    "number": 214,
+    "title": "Refusing to answer public servant authorised to question.",
+    "question": "Can I be punished for not answering a public servant's question during a legal investigation?"
+  },
+  {
+    "act": "BNS",
+    "number": 230,
+    "title": "Giving or fabricating false evidence with intent to procure conviction of capital offence.",
+    "question": "Can I be punished for giving false evidence that leads to someone's capital conviction?"
+  },
+  {
+    "act": "BNSS",
+    "number": 246,
+    "title": "What persons may be charged jointly.",
+    "question": "My friends and I were caught together after a shoplifting incident. Can we be tried together?"
+  },
+  {
+    "act": "BSA",
+    "number": 65,
+    "title": "Proof of signature and handwriting of person alleged to have signed or written document produced.",
+    "question": "When do I need to prove someone's handwriting in a legal document?"
+  },
+  {
+    "act": "BNS",
+    "number": 329,
+    "title": "Criminal trespass and house-trespass.",
+    "question": "My neighbor entered my garage without permission and stayed there, causing me anxiety. Is this criminal trespass or house-trespass according to the law?"
+  },
+  {
+    "act": "BNS",
+    "number": 211,
+    "title": "Omission to give notice or information to public servant by person legally bound to give it.",
+    "question": "What happens if I don't report a crime to the police when I'm supposed to?"
+  },
+  {
+    "act": "BSA",
+    "number": 82,
+    "title": "Presumption as to maps or plans made by authority of Government.",
+    "question": "What should I assume about maps made by the government if I'm in a legal dispute?"
+  },
+  {
+    "act": "BNS",
+    "number": 77,
+    "title": "Voyeurism.",
+    "question": "What if my friend took a video of his neighbor changing clothes in her backyard without her knowing and now wants to share it online?"
+  },
+  {
+    "act": "BNSS",
+    "number": 387,
+    "title": "Discharge of offender on submission of apology.",
+    "question": "Can a court discharge an offender who apologizes after refusing to do something they were required to do?"
+  },
+  {
+    "act": "BNS",
+    "number": 54,
+    "title": "Abettor present when offence is committed.",
+    "question": "What if my friend was present when I committed a crime that I could be considered an abettor for?"
+  },
+  {
+    "act": "BNSS",
+    "number": 123,
+    "title": "Procedure in respect of letter of request.",
+    "question": "What procedure should I follow for sending or receiving a letter of request under this chapter?"
+  },
+  {
+    "act": "BNSS",
+    "number": 182,
+    "title": "No inducement to be offered.",
+    "question": "Can the police offer money to my neighbor to get information, even if they say it’s voluntary?"
+  },
+  {
+    "act": "BNS",
+    "number": 299,
+    "title": "Deliberate and malicious acts, intended to outrage religious feelings of any class by insulting its religion or religious beliefs.",
+    "question": "Can I be punished for saying something offensive about someone else's religion in India?"
+  },
+  {
+    "act": "BNSS",
+    "number": 326,
+    "title": "Deposition of medical witness.",
+    "question": "What should I do if a medical expert gave a deposition that I want to use in a case against someone?"
+  },
+  {
+    "act": "BNS",
+    "number": 296,
+    "title": "Obscene acts and songs.",
+    "question": "Can singing an obscene song in a public place get me in trouble?"
+  }
+]
