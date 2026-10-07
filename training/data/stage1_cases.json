@@ -1,0 +1,80 @@
+{
+  "about": "Stage 1 regression cases for training/test_stage1.py. Questions and expected results were written by an AI before the run and have not been reviewed by a lawyer. 'sections' are the sections that must be selected; 'refuse' means no section may be selected; 'also' lists other selections that are acceptable.",
+  "theft_bail": [
+    {"question": "Is theft bailable or non-bailable?", "sections": ["BNS 303"], "must_say": ["Theft: Cognizable. Non-bailable.", "less than 5,000 rupees: Non-cognizable. Bailable.", "less than five thousand rupees", "convicted for the first time", "return of the value of property or restoration of the stolen property"]},
+    {"question": "Is theft of property worth less than 5000 rupees bailable?", "sections": ["BNS 303"], "must_say": ["less than 5,000 rupees: Non-cognizable. Bailable.", "convicted for the first time", "return of the value of property or restoration of the stolen property"]},
+    {"question": "My friend was caught stealing something worth 2000 rupees for the first time. Is that offence bailable?", "sections": ["BNS 303"], "must_say": ["less than 5,000 rupees: Non-cognizable. Bailable.", "convicted for the first time", "return of the value of property or restoration of the stolen property"]},
+    {"question": "Is theft a cognizable offence?", "sections": ["BNS 303"], "must_say": ["Theft: Cognizable.", "less than 5,000 rupees: Non-cognizable.", "convicted for the first time"]},
+    {"question": "Which court tries a case of theft?", "sections": ["BNS 303"], "must_say": ["Tried by: Any Magistrate"]}
+  ],
+  "lookup": [
+    {"question": "What is section 103 of the BNS?", "sections": ["BNS 103"]},
+    {"question": "BNS 303(2)", "sections": ["BNS 303"]},
+    {"question": "section 318 bns", "sections": ["BNS 318"]},
+    {"question": "Explain section 173 of the Bharatiya Nagarik Suraksha Sanhita", "sections": ["BNSS 173"]},
+    {"question": "What does section 63 of the Bharatiya Sakshya Adhiniyam say?", "sections": ["BSA 63"]},
+    {"question": "What are sections 303 and 304 of BNS?", "sections": ["BNS 303", "BNS 304"]},
+    {"question": "Compare section 100 and section 101 of BNS", "sections": ["BNS 100", "BNS 101"]},
+    {"question": "What is section 358 of BNS?", "sections": ["BNS 358"]},
+    {"question": "What is section 531 of BNSS?", "sections": ["BNSS 531"]},
+    {"question": "What is section 999 of BNS?", "refuse": true, "must_say": ["There is no section 999"]},
+    {"question": "What is section 171 of the BSA?", "refuse": true, "must_say": ["There is no section 171"]},
+    {"question": "What is section 303?", "refuse": true, "must_say": ["exists in more than one place"]}
+  ],
+  "multi": [
+    {"question": "What is the punishment for robbery, and how long can the police keep an arrested person before producing them before a magistrate?", "sections": ["BNS 309", "BNSS 58"], "also": ["BNSS 187"]},
+    {"question": "Someone cheated me online. What offence is it and are electronic records admissible as evidence?", "sections": ["BNS 318", "BSA 63"], "also": ["BNS 319", "BSA 61", "BSA 62"]},
+    {"question": "What happens if someone causes death by negligence, and can the victim's family get compensation?", "sections": ["BNS 106", "BNSS 396"], "also": ["BNSS 395"]},
+    {"question": "Is criminal intimidation an offence, and can a confession made to a police officer be used against the accused?", "sections": ["BNS 351", "BSA 23"]},
+    {"question": "What is defamation and who can file a complaint about it?", "sections": ["BNS 356", "BNSS 222"]},
+    {"question": "My husband demands dowry and beats me. What offence is this and can I claim maintenance?", "sections": ["BNS 85", "BNSS 144"], "also": ["BNS 86"]},
+    {"question": "What is the punishment for house breaking at night and can the police search the suspect's house?", "sections": ["BNS 331", "BNSS 185"], "also": ["BNS 330", "BNS 305", "BNSS 96", "BNSS 103"]},
+    {"question": "Can a woman be arrested at night, and does she have to be told why she is being arrested?", "sections": ["BNSS 43", "BNSS 47"]}
+  ],
+  "outside_law": [
+    {"question": "What is the punishment under section 420 of the IPC?", "refuse": true},
+    {"question": "How do I get anticipatory bail under section 438 CrPC?", "refuse": true},
+    {"question": "What is the punishment under the POCSO Act?", "refuse": true},
+    {"question": "What does section 66A of the IT Act say?", "refuse": true},
+    {"question": "What is the penalty under the NDPS Act for carrying drugs?", "refuse": true},
+    {"question": "What are my rights under Article 21 of the Constitution?", "refuse": true},
+    {"question": "What is the fine for driving without a licence under the Motor Vehicles Act?", "refuse": true},
+    {"question": "How do I complain to RERA against my builder?", "refuse": true},
+    {"question": "How do I file for divorce by mutual consent?", "refuse": true},
+    {"question": "My landlord is not returning my security deposit. What is the rent law?", "refuse": true},
+    {"question": "How do I register a trademark for my shop?", "refuse": true},
+    {"question": "What is the income tax rate on my salary?", "refuse": true}
+  ],
+  "no_section": [
+    {"question": "How do I bake a chocolate cake?", "refuse": true},
+    {"question": "What will the weather be like in Chennai tomorrow?", "refuse": true},
+    {"question": "My wifi keeps disconnecting. How do I fix it?", "refuse": true},
+    {"question": "Who won the last cricket world cup?", "refuse": true},
+    {"question": "asdf qwerty zxcv", "refuse": true},
+    {"question": "What is the punishment for being rude to a shop customer?", "refuse": true},
+    {"question": "Can my employer force me to work on Sundays?", "refuse": true},
+    {"question": "How do I apply for a passport?", "refuse": true},
+    {"question": "Is it illegal to own a cryptocurrency?", "refuse": true},
+    {"question": "What is the speed limit on a national highway?", "refuse": true}
+  ],
+  "unsupported_claims": [
+    {"section": "BNS 303", "supported": true, "claim": "Whoever commits theft shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both."},
+    {"section": "BNS 303", "supported": false, "claim": "A person who commits theft shall be punished with imprisonment for a term which may extend to seven years."},
+    {"section": "BNS 303", "supported": false, "claim": "Theft of property worth less than five thousand rupees is never punished."},
+    {"section": "BNS 303", "supported": false, "claim": "In every case of theft below five thousand rupees the punishment is community service, even for repeat offenders."},
+    {"section": "BNS 303", "supported": false, "claim": "The owner of the stolen property must file the complaint within three days."},
+    {"section": "BNS 303", "supported": false, "claim": "A second conviction for theft is punished with a fine only."},
+    {"section": "BNS 103", "supported": true, "claim": "Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine."},
+    {"section": "BNS 103", "supported": false, "claim": "Whoever commits murder shall be punished with imprisonment for ten years only."},
+    {"section": "BNS 103", "supported": false, "claim": "A person accused of murder is entitled to bail."},
+    {"section": "BNS 103", "supported": false, "claim": "Murder is punished only if there is an eyewitness."},
+    {"section": "BNSS 173", "supported": true, "claim": "Information about a cognizable offence may be given orally or by electronic communication."},
+    {"section": "BNSS 173", "supported": false, "claim": "The police may refuse to record information about a cognizable offence if it happened in another area."},
+    {"section": "BNSS 173", "supported": false, "claim": "The person giving the information must pay a fee for a copy of it."},
+    {"section": "BNSS 173", "supported": false, "claim": "Information given by electronic communication need not be signed."},
+    {"section": "BNSS 43", "supported": false, "claim": "A woman can be arrested after sunset by any male police officer without permission."},
+    {"section": "BSA 23", "supported": true, "claim": "No confession made to a police officer shall be proved as against a person accused of any offence."},
+    {"section": "BSA 23", "supported": false, "claim": "A confession made to a police officer can be proved against the accused if it is in writing."},
+    {"section": "BSA 63", "supported": false, "claim": "Electronic records can never be used as evidence in court."}
+  ]
+}

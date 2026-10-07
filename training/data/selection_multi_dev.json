@@ -1,0 +1,20 @@
+{
+  "note": "AI written, not reviewed by a lawyer. Questions with two parts, used only to choose how such questions are handled (training/test_selection.py). Different from the multi questions in phase1_questions.json and stage1_cases.json.",
+  "questions": [
+    {"question": "What is extortion and can the police arrest someone for it without a warrant?", "required": ["BNS 308", "BNSS 35"]},
+    {"question": "A man keeps following my daughter. Which offence is that, and how can she report it at the police station?", "required": ["BNS 78", "BNSS 173"]},
+    {"question": "Someone damaged my car on purpose. What is the offence, and what happens if the police will not investigate because it is non-cognizable?", "required": ["BNS 324", "BNSS 174"]},
+    {"question": "What is the punishment for kidnapping, and can a child be a witness in court?", "required": ["BNS 137", "BSA 124"]},
+    {"question": "What is snatching and what rights does an arrested person have to meet a lawyer?", "required": ["BNS 304", "BNSS 38"]},
+    {"question": "My business partner misused money I trusted him with. What offence is it, and who has to prove it in court?", "required": ["BNS 316", "BSA 104"]},
+    {"question": "What is rioting and what is an affray?", "required": ["BNS 191", "BNS 194"]},
+    {"question": "When can I use force to protect my house, and what is criminal trespass?", "required": ["BNS 35", "BNS 329"]},
+    {"question": "If the police arrest my brother, must they tell our family, and does a doctor have to examine him?", "required": ["BNSS 48", "BNSS 53"]},
+    {"question": "What is the punishment for rash driving, and how is a witness examined by the police?", "required": ["BNS 281", "BNSS 180"]},
+    {"question": "A woman died within seven years of marriage after dowry harassment. What is the offence and what does the court presume?", "required": ["BNS 80", "BSA 118"]},
+    {"question": "Is it an offence to marry again while my wife is alive, and can she claim maintenance?", "required": ["BNS 82", "BNSS 144"]},
+    {"question": "Someone hit me and broke my tooth. What is the offence, and can I get free medical treatment at a hospital?", "required": ["BNS 117", "BNSS 397"]},
+    {"question": "Can an accused person get a copy of the police report, and how long can he be held in jail while waiting for trial?", "required": ["BNSS 230", "BNSS 479"]},
+    {"question": "What is the offence of insulting a woman's modesty, and can a witness who cannot speak give evidence?", "required": ["BNS 79", "BSA 125"]}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "AI written, not reviewed by a lawyer. The plainest punishment questions, where the basic offence is expected first. Used to choose how a section is picked (training/test_selection.py).",
+  "questions": [
+    {"question": "What is the punishment for theft?", "correct": ["BNS 303"]},
+    {"question": "What is the punishment for theft", "correct": ["BNS 303"]},
+    {"question": "punishment for theft", "correct": ["BNS 303"]},
+    {"question": "What is the punishment for murder?", "correct": ["BNS 103"]},
+    {"question": "What is the punishment for robbery?", "correct": ["BNS 309"]},
+    {"question": "What is the punishment for cheating?", "correct": ["BNS 318"]},
+    {"question": "What is the punishment for rape?", "correct": ["BNS 64"]},
+    {"question": "What is the punishment for defamation?", "correct": ["BNS 356"]},
+    {"question": "What is the punishment for kidnapping?", "correct": ["BNS 137"]},
+    {"question": "What is the punishment for extortion?", "correct": ["BNS 308"]},
+    {"question": "What is the punishment for criminal intimidation?", "correct": ["BNS 351"]},
+    {"question": "What is the punishment for hurt?", "correct": ["BNS 115"]},
+    {"question": "What is the punishment for forgery?", "correct": ["BNS 336"]},
+    {"question": "What is the punishment for rioting?", "correct": ["BNS 191"]},
+    {"question": "What is the punishment for mischief?", "correct": ["BNS 324"]},
+    {"question": "What is the punishment for criminal trespass?", "correct": ["BNS 329"]},
+    {"question": "What is the punishment for criminal breach of trust?", "correct": ["BNS 316"]},
+    {"question": "What is the punishment for stalking?", "correct": ["BNS 78"]},
+    {"question": "What is the punishment for dowry death?", "correct": ["BNS 80"]},
+    {"question": "What is the punishment for attempt to murder?", "correct": ["BNS 109"]}
+  ]
+}
