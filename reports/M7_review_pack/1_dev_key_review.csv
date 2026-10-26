@@ -1,0 +1,103 @@
+﻿question_id,question,category,answerable,required_sections,acceptable_alternatives,should,conditions_that_matter,confidence,comment,reviewer,reviewer_qualification,date,corpus_hash
+DEV001,i think my roommate has been taking my money,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV002,somone took my bike last night,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV003,is it a crime to take someone's stuff when they are not looking,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV004,a stranger snatched my headphones on the road,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV005,bike riders pulled off my aunt's necklace,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV006,someone ran past and grabbed my phone,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV007,someone pointed a blade at me and asked for my wallet,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV008,i was attacked and looted on the way home,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV009,two men pinned me and took my gold ring,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV010,someone forced open our back door,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV011,we came home and found the lock smashed,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV012,what is the punishment for house breaking at night,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV013,my brother in law was keeping my gold and now says he wont give it back,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV014,the manager used money that was given to him for the office,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV015,i gave my scooter for safekeeping and it got sold,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV016,i transferred money for a flat that doesnt exist,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV017,fake lottery people took my savings,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV018,a seller took advance and blocked my number,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV019,someone is acting as me online to collect money,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV020,a fake electricity board employee collected cash from us,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV021,man lied that he was an army officer and cheated my family,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV022,the person next door took over part of my land,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV023,strangers are squatting on our plot,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV024,he came into our yard to threaten us and would not leave,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV025,there may be bloodshed over our boundary wall,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV026,both sides claim they possess the field and a fight is likely,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV027,which officer handles a land quarrel that could turn into a riot,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV028,access way to our farm got blocked and tempers are high,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV029,neighbour wont let us use the passage anymore,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV030,dispute about who may use the canal water,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV031,kids deliberately damaged my scooter,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV032,angry relative destroyed our furniture,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV033,someone ruined my crop on purpose,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV034,a stranger messaged that he will harm my kids,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV035,ex partner says he will destroy my reputation,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV036,he told me watch out or you will get hurt,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV037,blackmailer wants payment to delete my video,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV038,gang says pay up or your shop burns,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV039,i am being forced to give money out of fear,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV040,a driver got out and thrashed me,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV041,my relative keeps hitting me,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV042,someone punched my friend in the face,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV043,he slashed my arm with a sickle,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV044,a man threw boiling water on my sister,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV045,attacked with a hammer and bleeding,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV046,my in laws wont let me step out of the house,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV047,he bolted the door from outside and left me there,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV048,workers are being kept inside the factory and cannot go,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV049,a guy trails me whenever i go out,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV050,he keeps texting after i said i am not interested,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV051,my neighbour is monitoring my instagram and emails,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV052,senior at office keeps asking me for physical relations,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV053,a shop owner passed vulgar remarks at me,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV054,someone forced me to look at obscene videos,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV055,found a hidden camera in my hostel washroom,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV056,he is spreading my nude photos,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV057,a neighbour looks into our bathroom,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV058,after marriage they keep asking my family for cash and hurt me,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV059,my mother in law and husband make my life hell,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV060,what punishment for a husband who is cruel to his wife,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV061,my dad walked out and doesnt pay for us,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV062,old father wants his earning son to support him,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV063,how to get monthly support from husband,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV064,he wrote untrue things about me on facebook,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV065,my shop's name is being ruined by fake claims,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV066,someone is badmouthing me with made up stories,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV067,they signed my name without me knowing,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV068,relative produced a made up document about our house,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV069,someone altered my marksheet to misuse it,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV070,my father was run over by a reckless rider and passed away,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV071,patient died due to negligent surgery,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV072,what jail time for killing someone in an accident,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV073,autos speed dangerously in our lane,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV074,a jeep almost ran over children,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV075,can police act against reckless riding,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV076,cops wont lodge my case,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV077,how do i register an fir,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV078,police station says this is not their area so no complaint,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV079,cops detained me and wont say what i did,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV080,is it required to inform the person of the reason for arrest,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV081,friend was taken away with no explanation,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV082,he is in police custody since monday and no court yet,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV083,what is the maximum time before i must see a magistrate,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV084,can they lock me up for 48 hours,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV085,"police might arrest me tomorrow, what can i do now",,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV086,is there bail before being caught,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV087,someone filed a serious complaint on me and i am scared of arrest,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV088,"my cousin was picked up for a minor bailable matter, can we bring him home",,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV089,no money for surety but arrested,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV090,do i have a right to bail for petty offence,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV091,"i blurted out the crime to a constable, is that proof",,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV092,will a forced confession at the police station hold,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV093,can cops use my admission in the trial,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV094,are chat screenshots enough for court,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV095,can security camera video be used against the thief,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV096,"i recorded the conversation, can it be evidence",,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV097,cops recovered my bike but wont hand it over,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV098,how to release my truck held in a case,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV099,can court give me my seized laptop before trial ends,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV100,financial support after being hurt in a crime,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV101,does the state pay victims,,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
+DEV102,"my sister suffered in an assault, can she get money for treatment",,,,,,,,,,,,9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b
