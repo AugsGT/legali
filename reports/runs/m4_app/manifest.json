@@ -1,0 +1,57 @@
+{
+ "made": "2026-11-30T05:20:03",
+ "git_commit": "de86b855366047b4831ffeadf12cd51cb4a05eee",
+ "uncommitted_changes": true,
+ "code": "201e1aba789d14bb94474f0c517009d046db4e83d3eb94d3e4cdf2b2ef839f71",
+ "data": {
+  "backend/data/final/legali_corpus.json": "9369249070849772b9b7d88ae13b75a80d92c127fca164c0e9b435d8010d973b",
+  "backend/data/final/legali_ready.json": "2025424cdd53992c3792b687ec922aa8f782c45e85ded9e6ac2b91e24d194662",
+  "training/data/everyday_train.json": "f00d77b1e8db5241a8c7b562fa99e9f17808533c4f1623787d41e2765b8681c4",
+  "training/data/plain_questions.json": "e521248f067a00b5fa33b50089b9faa718cfe49857692923e16c900cf967a423"
+ },
+ "question_files": {
+  "random": "6b79e1e33d749cda48adb5a28fca6e2c704c0de1b03f9d48c21493e4993f6188",
+  "generated": "9a5b3c5245cfe520d28a6e2a72ea9369a7ebd55609add5347eba1b9f4bf5ec4c",
+  "handwritten": "47efc09452a54c6ef6d6eb5a517fcfb79e71b798b59eee1a07ef089115044b62",
+  "lookup": "c847425a0585294620aeee09e3644879353a1a092e84f2a0e343401d7e128674",
+  "multi": "c847425a0585294620aeee09e3644879353a1a092e84f2a0e343401d7e128674",
+  "oos": "c847425a0585294620aeee09e3644879353a1a092e84f2a0e343401d7e128674",
+  "bail": "c847425a0585294620aeee09e3644879353a1a092e84f2a0e343401d7e128674"
+ },
+ "index": {
+  "collection": "legali_corpus_v3",
+  "chunks": 1568,
+  "contents": "0b7537d1557fcf556df6f8c56d5d29a65686413f240181dc4a2e4e17e738b4aa"
+ },
+ "models": {
+  "choose": "qwen2.5:7b-instruct",
+  "choose_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "embedder": "training/outputs/search_embedder_plain",
+  "embedder_hash": "6a652cfca994903d856f415545135ea108b6aa32eb3bc8e73406ea9aba072004",
+  "reranker": "training/outputs/search_reranker_plain",
+  "reranker_hash": "b38587aa52f03dc1108c09cf966bb8840972bf2048403645c6cefdf17269009e",
+  "examples": "BAAI/bge-base-en-v1.5"
+ },
+ "prompts": "9621d9a0640a38aaa45155b52e1124456d56a2c812bbcb0443c787c3479af8ec",
+ "settings": {
+  "answer_mode": "choose",
+  "summary_mode": "off",
+  "min_relevance": -3.0,
+  "search_device": "cpu",
+  "keyword_weight": 0.2,
+  "candidates": 10,
+  "law_places": 9,
+  "example_weight": 0.7,
+  "candidate_chars": 900
+ },
+ "python": "3.12.10",
+ "packages": {
+  "chromadb": "1.5.9",
+  "sentence-transformers": "6.3.0",
+  "transformers": "5.24.1",
+  "torch": "2.11.0+cu128",
+  "openai": "3.60.0",
+  "langchain-community": "0.4.2",
+  "rank-bm25": "0.2.2"
+ }
+}
