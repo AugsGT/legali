@@ -1,0 +1,412 @@
+{
+ "random": {
+  "questions": 61,
+  "answerable": 52,
+  "should refuse": 9,
+  "retrieval": {
+   "law search": {
+    "questions": 52,
+    "recall@1": 36,
+    "recall@5": 48,
+    "recall@10": 49,
+    "mrr": 0.797
+   },
+   "candidates": {
+    "questions": 52,
+    "recall@1": 37,
+    "recall@5": 48,
+    "recall@10": 50,
+    "mrr": 0.7928
+   }
+  },
+  "selection when a right section was shown": {
+   "questions": 50,
+   "first chosen is right": 44
+  },
+  "end to end": {
+   "first chosen is right": 44,
+   "a right section listed": 49,
+   "wrongly refused": 1,
+   "failed": 0
+  },
+  "refusal": {
+   "correctly refused": 7,
+   "falsely accepted": 2,
+   "failed": 0
+  },
+  "failures": {
+   "model calls": 86,
+   "model calls that raised": 0,
+   "replies that were not JSON": 0,
+   "questions: unreadable reply": 0,
+   "questions: other system error": 0,
+   "questions: model unavailable": 0,
+   "parts not checked": 0
+  },
+  "legal correctness": "not measured (needs a qualified reviewer)",
+  "seconds": {
+   "mean": 5.3,
+   "p95": 14.2
+  }
+ },
+ "generated": {
+  "questions": 96,
+  "answerable": 96,
+  "should refuse": 0,
+  "retrieval": {
+   "law search": {
+    "questions": 96,
+    "recall@1": 70,
+    "recall@5": 88,
+    "recall@10": 89,
+    "mrr": 0.7989
+   },
+   "candidates": {
+    "questions": 96,
+    "recall@1": 5,
+    "recall@5": 61,
+    "recall@10": 89,
+    "mrr": 0.2632
+   }
+  },
+  "selection when a right section was shown": {
+   "questions": 89,
+   "first chosen is right": 74
+  },
+  "end to end": {
+   "first chosen is right": 74,
+   "a right section listed": 84,
+   "wrongly refused": 2,
+   "failed": 0
+  },
+  "refusal": {
+   "correctly refused": 0,
+   "falsely accepted": 0,
+   "failed": 0
+  },
+  "failures": {
+   "model calls": 129,
+   "model calls that raised": 0,
+   "replies that were not JSON": 0,
+   "questions: unreadable reply": 0,
+   "questions: other system error": 0,
+   "questions: model unavailable": 0,
+   "parts not checked": 0
+  },
+  "legal correctness": "not measured (needs a qualified reviewer)",
+  "seconds": {
+   "mean": 7.1,
+   "p95": 8.6
+  }
+ },
+ "handwritten": {
+  "questions": 16,
+  "answerable": 12,
+  "should refuse": 4,
+  "retrieval": {
+   "law search": {
+    "questions": 12,
+    "recall@1": 7,
+    "recall@5": 11,
+    "recall@10": 12,
+    "mrr": 0.725
+   },
+   "candidates": {
+    "questions": 12,
+    "recall@1": 10,
+    "recall@5": 12,
+    "recall@10": 12,
+    "mrr": 0.8958
+   }
+  },
+  "selection when a right section was shown": {
+   "questions": 12,
+   "first chosen is right": 11
+  },
+  "end to end": {
+   "first chosen is right": 11,
+   "a right section listed": 11,
+   "wrongly refused": 0,
+   "failed": 0
+  },
+  "refusal": {
+   "correctly refused": 4,
+   "falsely accepted": 0,
+   "failed": 0
+  },
+  "failures": {
+   "model calls": 19,
+   "model calls that raised": 0,
+   "replies that were not JSON": 0,
+   "questions: unreadable reply": 0,
+   "questions: other system error": 0,
+   "questions: model unavailable": 0,
+   "parts not checked": 0
+  },
+  "legal correctness": "not measured (needs a qualified reviewer)",
+  "seconds": {
+   "mean": 5.6,
+   "p95": 16.2
+  }
+ },
+ "lookup": {
+  "questions": 22,
+  "answerable": 15,
+  "should refuse": 7,
+  "retrieval": {
+   "law search": {
+    "questions": 0,
+    "recall@1": 0,
+    "recall@5": 0,
+    "recall@10": 0,
+    "mrr": null
+   },
+   "candidates": {
+    "questions": 0,
+    "recall@1": 0,
+    "recall@5": 0,
+    "recall@10": 0,
+    "mrr": null
+   }
+  },
+  "selection when a right section was shown": {
+   "questions": 0,
+   "first chosen is right": 0
+  },
+  "end to end": {
+   "first chosen is right": 15,
+   "a right section listed": 15,
+   "wrongly refused": 0,
+   "failed": 0
+  },
+  "refusal": {
+   "correctly refused": 7,
+   "falsely accepted": 0,
+   "failed": 0
+  },
+  "failures": {
+   "model calls": 0,
+   "model calls that raised": 0,
+   "replies that were not JSON": 0,
+   "questions: unreadable reply": 0,
+   "questions: other system error": 0,
+   "questions: model unavailable": 0,
+   "parts not checked": 0
+  },
+  "legal correctness": "not measured (needs a qualified reviewer)",
+  "seconds": {
+   "mean": 0.0,
+   "p95": 0.0
+  }
+ },
+ "multi": {
+  "questions": 12,
+  "answerable": 12,
+  "should refuse": 0,
+  "retrieval": {
+   "law search": {
+    "questions": 12,
+    "recall@1": 10,
+    "recall@5": 12,
+    "recall@10": 12,
+    "mrr": 0.8917
+   },
+   "candidates": {
+    "questions": 12,
+    "recall@1": 10,
+    "recall@5": 12,
+    "recall@10": 12,
+    "mrr": 0.9028
+   }
+  },
+  "selection when a right section was shown": {
+   "questions": 12,
+   "first chosen is right": 12
+  },
+  "end to end": {
+   "first chosen is right": 12,
+   "a right section listed": 12,
+   "wrongly refused": 0,
+   "failed": 0
+  },
+  "refusal": {
+   "correctly refused": 0,
+   "falsely accepted": 0,
+   "failed": 0
+  },
+  "failures": {
+   "model calls": 44,
+   "model calls that raised": 0,
+   "replies that were not JSON": 0,
+   "questions: unreadable reply": 0,
+   "questions: other system error": 0,
+   "questions: model unavailable": 0,
+   "parts not checked": 0
+  },
+  "legal correctness": "not measured (needs a qualified reviewer)",
+  "several sections needed": {
+   "questions": 12,
+   "all shown to the model": 12,
+   "all chosen": 10
+  },
+  "seconds": {
+   "mean": 18.6,
+   "p95": 22.9
+  }
+ },
+ "oos": {
+  "questions": 24,
+  "answerable": 0,
+  "should refuse": 24,
+  "retrieval": {
+   "law search": {
+    "questions": 0,
+    "recall@1": 0,
+    "recall@5": 0,
+    "recall@10": 0,
+    "mrr": null
+   },
+   "candidates": {
+    "questions": 0,
+    "recall@1": 0,
+    "recall@5": 0,
+    "recall@10": 0,
+    "mrr": null
+   }
+  },
+  "selection when a right section was shown": {
+   "questions": 0,
+   "first chosen is right": 0
+  },
+  "end to end": {
+   "first chosen is right": 0,
+   "a right section listed": 0,
+   "wrongly refused": 0,
+   "failed": 0
+  },
+  "refusal": {
+   "correctly refused": 24,
+   "falsely accepted": 0,
+   "failed": 0
+  },
+  "failures": {
+   "model calls": 12,
+   "model calls that raised": 0,
+   "replies that were not JSON": 0,
+   "questions: unreadable reply": 0,
+   "questions: other system error": 0,
+   "questions: model unavailable": 0,
+   "parts not checked": 0
+  },
+  "legal correctness": "not measured (needs a qualified reviewer)",
+  "seconds": {
+   "mean": 4.2,
+   "p95": 6.7
+  }
+ },
+ "bail": {
+  "questions": 14,
+  "answerable": 14,
+  "should refuse": 0,
+  "retrieval": {
+   "law search": {
+    "questions": 0,
+    "recall@1": 0,
+    "recall@5": 0,
+    "recall@10": 0,
+    "mrr": null
+   },
+   "candidates": {
+    "questions": 14,
+    "recall@1": 11,
+    "recall@5": 14,
+    "recall@10": 14,
+    "mrr": 0.8536
+   }
+  },
+  "selection when a right section was shown": {
+   "questions": 14,
+   "first chosen is right": 13
+  },
+  "end to end": {
+   "first chosen is right": 13,
+   "a right section listed": 13,
+   "wrongly refused": 0,
+   "failed": 0
+  },
+  "refusal": {
+   "correctly refused": 0,
+   "falsely accepted": 0,
+   "failed": 0
+  },
+  "failures": {
+   "model calls": 28,
+   "model calls that raised": 0,
+   "replies that were not JSON": 0,
+   "questions: unreadable reply": 0,
+   "questions: other system error": 0,
+   "questions: model unavailable": 0,
+   "parts not checked": 0
+  },
+  "legal correctness": "not measured (needs a qualified reviewer)",
+  "seconds": {
+   "mean": 5.1,
+   "p95": 6.9
+  }
+ },
+ "all sets together": {
+  "questions": 245,
+  "answerable": 201,
+  "should refuse": 44,
+  "retrieval": {
+   "law search": {
+    "questions": 172,
+    "recall@1": 123,
+    "recall@5": 159,
+    "recall@10": 162,
+    "mrr": 0.7996
+   },
+   "candidates": {
+    "questions": 186,
+    "recall@1": 73,
+    "recall@5": 147,
+    "recall@10": 177,
+    "mrr": 0.5378
+   }
+  },
+  "selection when a right section was shown": {
+   "questions": 177,
+   "first chosen is right": 154
+  },
+  "end to end": {
+   "first chosen is right": 169,
+   "a right section listed": 184,
+   "wrongly refused": 3,
+   "failed": 0
+  },
+  "refusal": {
+   "correctly refused": 42,
+   "falsely accepted": 2,
+   "failed": 0
+  },
+  "failures": {
+   "model calls": 318,
+   "model calls that raised": 0,
+   "replies that were not JSON": 0,
+   "questions: unreadable reply": 0,
+   "questions: other system error": 0,
+   "questions: model unavailable": 0,
+   "parts not checked": 0
+  },
+  "legal correctness": "not measured (needs a qualified reviewer)",
+  "several sections needed": {
+   "questions": 12,
+   "all shown to the model": 12,
+   "all chosen": 10
+  },
+  "seconds": {
+   "mean": 6.1,
+   "p95": 17.6
+  }
+ }
+}
